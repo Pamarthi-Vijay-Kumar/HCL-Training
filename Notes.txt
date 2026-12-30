@@ -1,0 +1,18 @@
+Types of CSS Selector
+-------------------------
+tag Id   ----------- tag#id
+tag Name ----------- tag.classname
+tag attribute ------ tag[attribute="value"]
+tag class attribute  tag.classname[attribute="value"]
+-------------------------------------------------------------
+XPath
+---------------------------
+xpath is an address of the element
+
+DOM - Document Object Model
+
+2 Types of xpath
+----------------
+1)Absolute xpath(full xpath)
+2)Relative xpath(partial xpath)
+  
