@@ -1,0 +1,23 @@
+<!DOCTYPE suite SYSTEM
+                "https://testng.org/testng-1.0.dtd">
+<suite name="Hotel Booking API Automation Suite">
+
+<listeners>
+    <listener class-name="listeners.TestListener"/>
+</listeners>
+
+<test name="Hotel Booking API Tests">
+
+    <classes>
+        <class name="tests.TaskA"/>
+        <class name="tests.TestB"/>
+        <class name="tests.TaskC"/>
+        <class name="tests.TaskD"/>
+        <class name="tests.TaskE"/>
+        <class name="tests.TaskF"/>
+        <class name="tests.TaskH"/>
+    </classes>
+
+</test>
+
+</suite>
