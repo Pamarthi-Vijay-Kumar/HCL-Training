@@ -1,13 +1,13 @@
 package tests;
 
-import configuration.Configuration;
+import configuration.Config;
 import org.json.simple.JSONObject;
 import org.testng.annotations.Test;
 
 import static io.restassured.RestAssured.*;
 import static org.hamcrest.Matchers.*;
 
-public class TaskC extends Configuration {
+public class TaskC extends Config {
 
     @SuppressWarnings("unchecked")
     @Test(groups = {"Smoke", "Positive", "Authentication"})
