@@ -14,7 +14,7 @@ public class TaskF extends Config {
     int id;
 
     @SuppressWarnings("unchecked")
-    @BeforeClass(alwaysRun = true)
+    @BeforeClass
     public void createData() {
         JSONObject login = new JSONObject();
         login.put("username", "admin");

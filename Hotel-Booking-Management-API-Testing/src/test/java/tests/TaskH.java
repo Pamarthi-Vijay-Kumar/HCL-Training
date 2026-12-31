@@ -10,7 +10,7 @@ import static org.hamcrest.Matchers.*;
 
 public class TaskH extends Config {
 
-    @DataProvider(name = "validData")
+    @DataProvider
     public Object[][] validData() {
         return new Object[][]{
                 {"Vijay", "Kumar", 125, true, "2027-02-10", "2027-02-13", "Breakfast"},
@@ -59,7 +59,7 @@ public class TaskH extends Config {
 
     // Each row: field to change, new value (null removes it), observed status.
     // Rows with status 200 show missing validation in the API.
-    @DataProvider(name = "edgeData")
+    @DataProvider
     public Object[][] edgeData() {
         return new Object[][]{
                 {"firstname", null, 500},

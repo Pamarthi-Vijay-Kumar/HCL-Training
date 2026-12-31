@@ -1,15 +1,15 @@
 package tests;
 
-import configuration.Configuration;
+import configuration.Config;
 import org.json.simple.JSONObject;
 import org.testng.annotations.Test;
 
 import static io.restassured.RestAssured.*;
 import static org.hamcrest.Matchers.*;
 
-public class TestB extends Configuration {
+public class TestB extends Config {
 
-    @Test(groups = {"Smoke", "Positive"})
+    @Test
     public void bookings(){
         when().get("/booking")
                 .then()
@@ -19,7 +19,7 @@ public class TestB extends Configuration {
                 .log().all();
     }
 
-    @Test(groups = {"Positive"})
+    @Test
     public void searchBooking() {
         given()
                 .queryParam("firstname", "Vijay")
@@ -31,7 +31,7 @@ public class TestB extends Configuration {
                 .log().all();
     }
 
-    @Test(groups = {"Smoke", "Positive", "CRUD"})
+    @Test
     public void createBooking() {
 
         JSONObject request = new JSONObject();
@@ -60,7 +60,7 @@ public class TestB extends Configuration {
                 .log().all();
     }
 
-    @Test(groups = {"Positive", "CRUD"})
+    @Test
     public void getBookingById() {
 
         JSONObject request = new JSONObject();

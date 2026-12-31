@@ -13,7 +13,7 @@ public class TaskE extends Config {
     String lastname = "Kumar" + System.currentTimeMillis();
     int id;
 
-    @BeforeClass(alwaysRun = true)
+    @BeforeClass
     public void createData() {
         JSONObject request = new JSONObject();
 
